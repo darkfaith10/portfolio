@@ -1,0 +1,8 @@
+@tailwind base; @tailwind components; @tailwind utilities;
+html { scroll-behavior: smooth; }
+body { @apply bg-cream font-sans text-ink antialiased; background-image: radial-gradient(#11111122 1.2px, transparent 1.2px); background-size: 22px 22px; overflow-x: hidden; }
+.brut { @apply rounded-2xl border-[3px] border-ink shadow-[6px_6px_0_#111]; }
+.chip { @apply rounded-full border-2 border-ink bg-white px-3 py-1 text-xs font-semibold; }
+.btn { @apply inline-flex items-center gap-2 rounded-full border-[3px] border-ink px-5 py-2.5 text-sm font-bold shadow-[4px_4px_0_#111] transition hover:-translate-y-0.5 hover:shadow-[6px_6px_0_#111] active:translate-y-0.5 active:shadow-[2px_2px_0_#111]; }
+.marquee { display: flex; width: max-content; animation: marq 28s linear infinite; }
+@keyframes marq { to { transform: translateX(-50%); } }
