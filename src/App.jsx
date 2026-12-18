@@ -197,7 +197,7 @@ export default function App() {
   return (
     <>
       <Nav /><Hero /><Marquee /><Stats /><About /><Experience /><Projects /><Skills /><Contact />
-      <footer className="border-t-[3px] border-ink bg-ink py-6 text-center text-sm font-semibold text-cream">© {new Date().getFullYear()} {me.name} · made with ✦ and a little pickle juice</footer>
+      <footer className="border-t-[3px] border-ink bg-ink py-6 text-center text-sm font-semibold text-cream">© {new Date().getFullYear()} {me.name} · made with ❤️ and a little pickle juice</footer>
     </>
   );
 }
